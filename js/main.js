@@ -107,7 +107,7 @@ scrollIndicator.addEventListener('click', () => {
 
 // フェードインアニメーション関数
 function animateOnScroll() {
-  const elements = document.querySelectorAll('.fade-in, .menu-card');
+  const elements = document.querySelectorAll('.fade-in, .menu-card, .sunset-card');
 
   elements.forEach(element => {
     const elementTop = element.getBoundingClientRect().top;
@@ -121,6 +121,18 @@ function animateOnScroll() {
 
 // メニューカードのホバーエフェクト
 menuCards.forEach(card => {
+  card.addEventListener('mouseenter', () => {
+    card.style.transform = 'translateY(-10px) scale(1.02)';
+  });
+
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = 'translateY(0) scale(1)';
+  });
+});
+
+// 夕焼けギャラリーカードのホバーエフェクト
+const sunsetCards = document.querySelectorAll('.sunset-card');
+sunsetCards.forEach(card => {
   card.addEventListener('mouseenter', () => {
     card.style.transform = 'translateY(-10px) scale(1.02)';
   });

@@ -291,6 +291,102 @@ body {
     color: var(--secondary-color);
 }
 
+/* 夕焼けギャラリーセクション */
+.sunset-gallery {
+    padding: 6rem 0;
+    background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%);
+}
+
+.gallery-subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--text-light);
+    margin-bottom: 3rem;
+    font-weight: 300;
+}
+
+.sunset-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.sunset-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow-light);
+    transition: var(--transition);
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.sunset-card.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.sunset-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-medium);
+}
+
+.sunset-image {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+}
+
+.sunset-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.sunset-card:hover .sunset-image img {
+    transform: scale(1.1);
+}
+
+.sunset-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(146, 160, 181, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.sunset-card:hover .sunset-overlay {
+    opacity: 1;
+}
+
+.sunset-overlay i {
+    font-size: 2rem;
+    color: var(--white);
+    animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
 /* 予約セクション */
 .reservation-section {
     padding: 6rem 0;
@@ -531,6 +627,11 @@ body {
         gap: 1.5rem;
     }
 
+    .sunset-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
     .reservation-form-container {
         padding: 2rem;
         margin: 0 1rem;
@@ -560,6 +661,10 @@ body {
     }
 
     .menu-card {
+        margin: 0 1rem;
+    }
+
+    .sunset-card {
         margin: 0 1rem;
     }
 
