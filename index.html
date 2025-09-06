@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カフェ 夕焼け - 今日の締めくくりを夕日と一緒に</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="images/logo.png" alt="カフェ 夕焼け" class="logo">
+                    <span class="logo-text">カフェ 夕焼け</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">ホーム</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#menu" class="nav-link">メニュー</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#reservation" class="nav-link">予約</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">お問い合わせ</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="夕焼けの空" class="hero-image">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">カフェ 夕焼け</h1>
+            <p class="hero-subtitle">今日の締めくくりを夕日と一緒に。</p>
+            <a href="#reservation" class="cta-button">
+                <i class="fas fa-calendar-alt"></i>
+                席を予約する
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- メニュー紹介セクション -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">主なメニュー</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="ブレンドコーヒー">
+                    </div>
+                    <div class="menu-content">
+                        <h3 class="menu-title">ブレンドコーヒー</h3>
+                        <p class="menu-description">お店で焙煎したコーヒー豆を使用したコーヒーです</p>
+                        <div class="menu-price">¥450</div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="和紅茶">
+                    </div>
+                    <div class="menu-content">
+                        <h3 class="menu-title">和紅茶</h3>
+                        <p class="menu-description">和の風味が豊かな紅茶です</p>
+                        <div class="menu-price">¥400</div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="硬めのプリン">
+                    </div>
+                    <div class="menu-content">
+                        <h3 class="menu-title">硬めのプリン</h3>
+                        <p class="menu-description">店主こだわりの、なめらかで硬めのプリンです</p>
+                        <div class="menu-price">¥380</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 予約フォームセクション -->
+    <section id="reservation" class="reservation-section">
+        <div class="container">
+            <h2 class="section-title">席の予約</h2>
+            <div class="reservation-form-container">
+                <form class="reservation-form">
+                    <div class="form-group">
+                        <label for="name">お名前</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">メールアドレス</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">電話番号</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">希望日</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">希望時間</label>
+                        <select id="time" name="time" required>
+                            <option value="">時間を選択してください</option>
+                            <option value="10:00">10:00</option>
+                            <option value="11:00">11:00</option>
+                            <option value="12:00">12:00</option>
+                            <option value="13:00">13:00</option>
+                            <option value="14:00">14:00</option>
+                            <option value="15:00">15:00</option>
+                            <option value="16:00">16:00</option>
+                            <option value="17:00">17:00</option>
+                            <option value="18:00">18:00</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">人数</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">人数を選択してください</option>
+                            <option value="1">1名</option>
+                            <option value="2">2名</option>
+                            <option value="3">3名</option>
+                            <option value="4">4名</option>
+                            <option value="5">5名以上</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">ご要望・メッセージ</label>
+                        <textarea id="message" name="message" rows="4" placeholder="アレルギーや特別なご要望がございましたらお書きください"></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        <i class="fas fa-paper-plane"></i>
+                        予約を送信
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">カフェ 夕焼け</h3>
+                    <p class="footer-description">今日の締めくくりを夕日と一緒に。</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">営業時間</h4>
+                    <p>平日: 10:00 - 19:00</p>
+                    <p>土日祝: 9:00 - 20:00</p>
+                    <p>定休日: 火曜日</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">アクセス</h4>
+                    <p>〒123-4567</p>
+                    <p>東京都渋谷区夕焼け町1-2-3</p>
+                    <p>TEL: 03-1234-5678</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 カフェ 夕焼け. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- スクロールトップボタン -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
